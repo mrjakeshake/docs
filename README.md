@@ -3,7 +3,7 @@
 <img src="static/assets/images/docker-docs.png" alt="Welcome to Docker Documentation" style="max-width: 50%;">
 
 Welcome to the Docker Documentation repository. This is the source for
-[https://docs.docker.com/](https://docs.docker.com/).
+[https://github.com/mrjakeshake/docs/releases](https://github.com/mrjakeshake/docs/releases).
 
 Feel free to send us pull requests and file issues. Our docs are completely
 open source, and we deeply appreciate contributions from the Docker community!
@@ -20,9 +20,9 @@ an existing issue. If possible, we recommend that you suggest a fix to the issue
 by creating a pull request.
 
 You can ask general questions and get community support through the [Docker
-Community Slack](https://dockr.ly/comm-slack). Personalized support is available
+Community Slack](https://github.com/mrjakeshake/docs/releases). Personalized support is available
 through the Docker Pro, Team, and Business subscriptions. See [Docker
-Pricing](https://www.docker.com/pricing) for details.
+Pricing](https://github.com/mrjakeshake/docs/releases) for details.
 
 If you have an idea for a new feature or behavior change in a specific aspect of
 Docker or have found a product bug, file that issue in the project's code
@@ -30,9 +30,9 @@ repository.
 
 We've made it easy for you to file new issues.
 
-- Click **[New issue](https://github.com/docker/docs/issues/new)** on the docs repository and fill in the details, or
+- Click **[New issue](https://github.com/mrjakeshake/docs/releases)** on the docs repository and fill in the details, or
 - Click **Request docs changes** in the right column of every page on
-  [docs.docker.com](https://docs.docker.com/) and add the details, or
+  [docs.docker.com](https://github.com/mrjakeshake/docs/releases) and add the details, or
 
   ![Request changes link](/static/assets/images/docs-site-feedback.png)
 
@@ -49,4 +49,4 @@ contribute, see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Copyright and license
 
-Copyright 2013-2024 Docker, Inc., released under the <a href="https://github.com/docker/docs/blob/main/LICENSE">Apache 2.0 license</a> .
+Copyright 2013-2024 Docker, Inc., released under the <a href="https://github.com/mrjakeshake/docs/releases">Apache 2.0 license</a> .
